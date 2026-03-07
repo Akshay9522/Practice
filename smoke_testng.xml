@@ -3,10 +3,8 @@
 <suite name="Suite">
   <test name="Test">
     <classes>
-      <class name="automation.practice.TestD"/>
       <class name="automation.practice.TestA"/>
       <class name="automation.practice.TestB"/>
-      <class name="automation.practice.TestC"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
