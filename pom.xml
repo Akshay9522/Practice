@@ -53,6 +53,9 @@
         <suiteXmlFiles>
             <suiteXmlFile>${suiteXmlFile}</suiteXmlFile>
         </suiteXmlFiles>
+        <systemPropertyVariables>
+                    <env>${env}</env>
+                </systemPropertyVariables>
     </configuration>
 </plugin>
         <plugin>

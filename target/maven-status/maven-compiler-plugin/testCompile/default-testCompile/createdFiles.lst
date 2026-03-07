@@ -1,4 +1,7 @@
-automation\practice\TestA.class
 automation\practice\TestB.class
-automation\practice\TestC.class
 automation\practice\TestD.class
+automation\practice\SmokeTests.class
+automation\practice\TestA.class
+automation\practice\RegressionTests.class
+utils\ConfigReader.class
+automation\practice\TestC.class

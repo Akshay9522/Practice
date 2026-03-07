@@ -7,6 +7,7 @@
       <class name="automation.practice.TestA"/>
       <class name="automation.practice.TestB"/>
       <class name="automation.practice.TestC"/>
+      <class name="automation.practice.RegressionTests"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
